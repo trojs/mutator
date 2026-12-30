@@ -12,7 +12,7 @@
         "lint:fix": "eslint --fix",
         "lint:report": "eslint src/*.js -f json -o report.json",
         "test": "node --test --experimental-test-coverage --test-reporter=spec --test-reporter=lcov --test-reporter-destination=stdout --test-reporter-destination=./coverage/lcov.info",
-        "cpd": "node_modules/jscpd/bin/jscpd src",
+        "cpd": "jscpd src",
         "vulnerabilities": "npm audit --only=prod"
     },
     "type": "module",
@@ -22,7 +22,7 @@
     ],
     "main": "src/default.js",
     "devDependencies": {
-        "@trojs/lint": "^0.4.0",
+        "@trojs/lint": "^0.5.0",
         "eslint": "^10.0.0",
         "globals": "^17.0.0",
         "jscpd": "^5.0.0"
